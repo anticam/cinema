@@ -76,5 +76,13 @@ annotate service.Movies with @(
             Value : director,
         },
     ],
+    UI.HeaderInfo : {
+        Title : {
+            $Type : 'UI.DataField',
+            Value : title,
+        },
+        TypeName : '',
+        TypeNamePlural : '',
+    },
 );
 

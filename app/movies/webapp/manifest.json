@@ -43,13 +43,15 @@
     }
   },
   "sap.ui5": {
-    "flexEnabled": true,
+    "flexEnabled": false,
     "dependencies": {
       "minUI5Version": "1.147.2",
       "libs": {
         "sap.m": {},
         "sap.ui.core": {},
-        "sap.fe.templates": {}
+        "sap.fe.templates": {},
+        "sap.ui.richtexteditor": {},
+        "sap.fe.macros": {}
       }
     },
     "contentDensities": {
@@ -131,7 +133,21 @@
           "options": {
             "settings": {
               "editableHeaderContent": false,
-              "contextPath": "/Movies"
+              "contextPath": "/Movies",
+              "content": {
+                "body": {
+                  "sections": {
+                    "RichTextEditorDescription": {
+                      "template": "movies.ext.fragment.RichTextEditorDescription",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "GeneratedFacet1"
+                      },
+                      "title": "Description"
+                    }
+                  }
+                }
+              }
             }
           }
         }
